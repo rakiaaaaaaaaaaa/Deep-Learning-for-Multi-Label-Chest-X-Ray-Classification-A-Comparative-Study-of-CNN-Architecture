@@ -21,12 +21,5 @@ Select the architecture using validation macro ROC-AUC. Select per-class F1 thre
 ## Evaluation
 Report per-class ROC-AUC, average precision, F1, sensitivity, specificity; macro/micro ROC-AUC and average precision; Brier score; and 15-bin expected calibration error. Evaluate the held-out test partition only after architecture selection and threshold determination.
 
-## Additional work required before publication
-1. Repeat training with multiple random seeds.
-2. Add patient-level bootstrap confidence intervals.
-3. Add Grad-CAM qualitative review with a defined sampling protocol.
-4. Document exact dataset version, image count, metadata coverage, runtime, hardware, and any incomplete model runs.
-5. Discuss weak-label noise, class imbalance, domain shift, and the lack of clinical validation.
-
 ## Intended use
 Research and education only. This model is not validated for clinical diagnosis or decision-making.
